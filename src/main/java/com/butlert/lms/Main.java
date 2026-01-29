@@ -1,8 +1,9 @@
+package com.butlert.lms;
 /**
  * Timothy Butler
  * CEN 3024C - Software Development 1
  * May 16, 2025,
- * Main.java
+ * main.java.com.butlert.lms.Main.java
  * This class is our main program that handles the core logic. The intended behavior is for the user to have
  * a menu that appears and loops until they exit. They can perform four actions add, remove, display and load from file.
  * The design is that the main is left minimal and the logic is in displayMenu() and handleUserInput() to keep
@@ -39,8 +40,8 @@ public class Main {
             }
 
             System.out.println("Please type the number of the action you want to take");
-            System.out.println("1. Add Patron");
-            System.out.println("2. Remove Patron");
+            System.out.println("1. Add main.java.com.butlert.lms.Patron");
+            System.out.println("2. Remove main.java.com.butlert.lms.Patron");
             System.out.println("3. Display Patrons");
             System.out.println("4. Load Patrons from File");
             System.out.println("5. Exit");

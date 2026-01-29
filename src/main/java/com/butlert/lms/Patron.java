@@ -1,8 +1,10 @@
+package com.butlert.lms;
+
 /**
  * Timothy Butler
  * CEN 3024C - Software Development 1
  * May 16, 2025,
- * Patron.java
+ * main.java.com.butlert.lms.Patron.java
  * This class is used to create the patron object that will be stored in memory for all patrons created
  */
 

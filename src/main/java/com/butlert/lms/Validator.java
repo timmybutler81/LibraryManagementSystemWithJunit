@@ -1,8 +1,10 @@
+package com.butlert.lms;
+
 /**
  * Timothy Butler
  * CEN 3024C - Software Development 1
  * May 16, 2025,
- * Validator.java
+ * main.java.com.butlert.lms.Validator.java
  * This class is to abstract away the validation logic, so it can be reused in more than one place.
  * It has a list of validation methods to ensure all data excepted is properly formatted.
  */

@@ -1,8 +1,9 @@
+package com.butlert.lms;
 /**
  * Timothy Butler
  * CEN 3024C - Software Development 1
  * May 16, 2025,
- * LibrarySystem.java
+ * main.java.com.butlert.lms.LibrarySystem.java
  * This class is where the main crud operations happen. The goal is abstraction from the main method and
  * this class can be instantiated from main to perform these functions.
  */
@@ -42,14 +43,14 @@ public class LibrarySystem {
     public void removePatron(int id) {
 
         if (findPatronById(id) == null) {
-            System.out.println("Patron does not exist in the system");
+            System.out.println("main.java.com.butlert.lms.Patron does not exist in the system");
             return;
         }
 
         Patron tempPatron = findPatronById(id);
 
         patronList.remove(tempPatron);
-        System.out.println("Patron ID: " + id + " has been removed.");
+        System.out.println("main.java.com.butlert.lms.Patron ID: " + id + " has been removed.");
         System.out.println();
         displayAllPatrons();
     }
@@ -129,7 +130,7 @@ public class LibrarySystem {
     /**
      * method: findPatronById
      * parameters: id
-     * return: Patron object
+     * return: main.java.com.butlert.lms.Patron object
      * purpose: looks up patron by id in the patronList
      */
     public Patron findPatronById(int id) {
